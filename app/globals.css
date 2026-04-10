@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap');
+
+@theme inline {
+  --color-background: #f5f5f5;
+  --color-foreground: #0f0f0f;
+  --color-card: #ffffff;
+  --color-card-foreground: #0f0f0f;
+  --color-primary: #6e0ad6;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #f5f5f5;
+  --color-secondary-foreground: #0f0f0f;
+  --color-muted: #f5f5f5;
+  --color-muted-foreground: #71717a;
+  --color-accent: #f5f5f5;
+  --color-accent-foreground: #0f0f0f;
+  --color-destructive: #ef4444;
+  --color-border: #e4e4e7;
+  --color-input: #e4e4e7;
+  --color-ring: #6e0ad6;
+  
+  /* OLX specific colors */
+  --color-olx-purple: #6e0ad6;
+  --color-olx-purple-light: #8b2fe8;
+  --color-olx-gray-bg: #f5f5f5;
+  --color-olx-gray-text: #71717a;
+  
+  --font-sans: 'Nunito Sans', var(--font-nunito-sans), sans-serif;
+  --radius-lg: 0.5rem;
+  --radius-md: 0.375rem;
+  --radius-sm: 0.25rem;
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
